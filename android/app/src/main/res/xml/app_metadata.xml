@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppFunctionAppMetadata xmlns:appfn="http://schemas.android.com/apk/res-auto"
+    appfn:description="Auto Bridge provides voice-controlled access to Jira project management and Home Assistant smart home controls while driving."
+    appfn:displayDescription="Manage Jira tickets and control smart home devices hands-free via Gemini." />
